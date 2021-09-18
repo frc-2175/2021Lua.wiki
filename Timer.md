@@ -1,0 +1,1 @@
+Timers are objects that can be assigned to a variable to easily track time. They can be created as such: `exampleTimer = Timer:new()`. After being created, timers must be started. This can be done by running `exampleTimer:start()`.
