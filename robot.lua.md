@@ -1,0 +1,3 @@
+# Robot.lua
+
+Robot.lua is the main Lua file that controls the robot. First, setup code for teleop and autonomous happen inside the functions `teleopPeriodic` and `autonomousPereodic`, respectively. Periodic code is run in a while loop at approximately 50hz. The highest level teleop code should be written inside `teleopPeriodic` . For example, to tell the robot to turn right when the joystick is pushed right, that would be defined in `teleopPeriodic`. Next, autonomous code is defined in a separate, but very similar function, `autonomousPeriodic`. 
