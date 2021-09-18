@@ -1,0 +1,1 @@
+This repo is a wrapper around the FIRST C++ library, for Lua. Using Lua allows for easier and faster development, while still keeping compatibility with official FIRST libraries, and third party C++ and Lua libraries.
